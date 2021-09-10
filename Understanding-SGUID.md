@@ -43,4 +43,5 @@ For the main character, it’s better to simply _Invalidate_ the SGUID value and
 You won’t notice that until you package for shipping. In shipping mode Epic seem to add memory address encoded into the internal name of the actor… and that is going to change every time you launch the game (to difficult the work of memory scanners used by cheaters).
 
 So, for a main character, I simply will NOT use the SGUID making nodes in constructor…
+
 I just leave it as a 0000-0000-0000 guid instead.
