@@ -34,6 +34,7 @@ So, to counter this inconvenience, I add to Blueprint a *SGUID* property and use
 ***
 
 [IMPORTANT]:
+
 Since Fortnite cheaters appeared, Epic Games is encrypting ID of some core actors, like the main playable character.
 But they only do this at runtime (shipping package), this is hardcoded into the Unreal Engine.
 
