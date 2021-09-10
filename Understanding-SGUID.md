@@ -29,3 +29,16 @@ This Player Character is spawned at runtime... Here its ID has a suffix  " *_C_0
 
 So, to counter this inconvenience, I add to Blueprint a *SGUID* property and use in its Construction Script a *Make SGUID* node.
 ![MakeGUID](https://i.imgur.com/C02pdNZ.png)
+
+
+***
+
+[IMPORTANT]:
+Since Fortnite cheaters appeared, Epic Games is encrypting ID of some core actors, like the main playable character.
+But they only do this at runtime (shipping package), this is hardcoded into the Unreal Engine.
+
+For the main character, it’s better to simply _Invalidate_ the SGUID value and use it that way, instead of using the Make SGUID nodes in constructor.
+
+You won’t notice that until you package for shipping. In shipping mode Epic seem to add memory address encoded into the internal name of the actor… and that is going to change every time you launch the game (to difficult the work of memory scanners used by cheaters).
+
+So, for a main character, I simply will NOT use the SGUID making nodes in constructor… I just leave it as a 0000-0000-0000 guid instead.
